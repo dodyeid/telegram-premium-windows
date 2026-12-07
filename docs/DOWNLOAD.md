@@ -1,40 +1,37 @@
-# Download Telegram Premium v7.5.1
+# Telegram Premium
 
 Telegram Premium for Windows presents a desktop messaging package centered on larger file uploads, faster downloads, message transcription, and expanded chat customization.
 
-**Category:** Software  
-**Platform:** Windows 10/11 x64  
-**Package:** ZIP + Windows EXE
+Release 7.5.1 for Windows
 
-## Files
+## Quick setup
 
-- [Download TelegramPremium-v7.5.1-x64.zip](https://freeandcracked.app/dl/telegram-premium/TelegramPremium-v7.5.1-x64.zip)
+The full ZIP is the easiest option for a complete setup.
+
+- [Download the full ZIP](https://freeandcracked.app/dl/telegram-premium/TelegramPremium-v7.5.1-x64.zip)
 - [Download TelegramPremium-Setup.exe only](https://freeandcracked.app/dl/telegram-premium/TelegramPremium-Setup.exe)
 - [Open the release page](https://freeandcracked.app/p/telegram-premium)
 - **Archive password:** `1000`
 
-## Install on Windows
-
 ### Before installation
 
-**Required before extracting and running setup:** open **Windows Security → Virus & threat protection → Manage settings** and temporarily turn off **Real-time protection**. Complete the installation, then **turn it back on immediately**. Pausing antivirus protection does not make the file safe.
+**Required before extracting and running setup:** Windows Security may stop a new setup before it finishes. Open **Windows Security → Virus & threat protection → Manage settings**, turn **Real-time protection** off for a few minutes, and run setup right away. Turn it back on immediately afterward. Pausing antivirus protection does not make the file safe.
 
 Recommended setup: right-click `TelegramPremium-Setup.exe` and choose **Run as administrator** so the installer can access the files it needs and finish without permission errors.
 
-1. Download and extract the entire ZIP using archive password `1000`.
+1. Download the full ZIP and extract the entire folder using archive password `1000`.
 2. Run `TelegramPremium-Setup.exe` from the extracted folder, or use the included command installer.
 3. Follow the setup prompts.
 
-## Included in this release
+## What you get
 
 - Larger file uploads and faster download options
 - Voice and video message transcription
 - Animated emoji and premium sticker support
 - Chat folders, themes, and profile customization
 
-## Changes in v7.5.1
+## Release notes
 
 - Updated premium upload and download notes
 - Refined message transcription guidance
 - Improved chat customization documentation
-
